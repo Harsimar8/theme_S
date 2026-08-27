@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Terrain Tools - Detached Suite</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- DUAL-COLUMN TACTICAL DOCK (DETACHED MODE) -->
+    <aside class="tactical-menu-dock panel-open" style="width: 100%; height: 100%; border: none; box-shadow: none; position: relative;">
+
+        <!-- COLUMN 1: LEFT CATEGORY RAIL -->
+        <div id="categoryRail" class="category-rail"></div>
+
+        <!-- COLUMN 2: ACTIVE TOOL DRAWER -->
+        <div class="tool-drawer" style="flex: 1; height: 100%;">
+            <!-- PANEL HEADER -->
+            <div id="panelHeaderContainer" style="display: flex; justify-content: space-between; align-items: center; width: 100%;">
+                <span class="drawer-title" style="font-weight: bold; font-size: 13px; letter-spacing: 0.5px;">TACTICAL TOOLS (DETACHED)</span>
+            </div>
+
+            <!-- DYNAMIC SECTIONS -->
+            <div id="dynamicPanelContent"></div>
+
+            <!-- STATUS BAR -->
+            <div class="panel-status">
+                <span class="status-dot"></span>
+                <span id="statusText">Detached tools panel ready</span>
+            </div>
+        </div>
+
+    </aside>
+
+    <!-- CENTER NOTIFICATION TOAST -->
+    <div id="toolNotification" class="tool-notification">
+        <span class="notification-icon">✓</span>
+        <div>
+            <div id="notificationText">Tool Action</div>
+        </div>
+    </div>
+
+    <!-- Leaflet JS (Included for parity if render.js references map components) -->
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+    <!-- Scripts -->
+    <script type="module" src="render.js"></script>
+    <script type="module" src="script.js"></script>
+</body>
+</html>
