@@ -1,0 +1,19 @@
+{
+  "name": "tool_final",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.html",
+  "scripts": {
+    "dev": "vite"
+  },
+  "keywords": [],
+  "devDependencies": {
+    "vite": "^8.2.2"
+  },
+  "dependencies": {
+    "milsymbol": "^3.0.4"
+  }
+}
